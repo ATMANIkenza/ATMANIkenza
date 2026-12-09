@@ -20,25 +20,11 @@
 
 ## About Me
 
-Fifth-year Software Engineering student at the **University of Boumerdes (UMBB)**, focused on **backend engineering** and **applied artificial intelligence**. I build distributed web systems and bring machine learning into production, from async microservices to deep learning models. Currently exploring **LLMs, RAG and AI-powered applications**.
-
----
-
-## Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,nestjs,express,django" />
-
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" />
-
-`PyTorch` · `TensorFlow` · `Scikit-learn` · `Pandas` · `NumPy` · `Computer Vision` · `Deep Learning` · `LLMs` · `RAG`
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,rabbitmq" />
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,postman,figma" />
-
-</div>
+- 5th year Software Engineering student at **UMBB**
+- Interested in **Artificial Intelligence, Machine Learning & Deep Learning**
+- Currently learning **LLMs, RAG & AI-powered applications**
+- Experienced in **Web and AI Development, APIs, Microservices & Docker**
+- Always learning and building new projects
 
 ---
 
