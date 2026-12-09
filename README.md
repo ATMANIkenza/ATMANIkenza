@@ -20,11 +20,13 @@
 
 ## About Me
 
-- 5th year Software Engineering student at **UMBB**
-- Interested in **Artificial Intelligence, Machine Learning & Deep Learning**
-- Currently learning **LLMs, RAG & AI-powered applications**
-- Experienced in **Web and AI Development, APIs, Microservices & Docker**
-- Always learning and building new projects
+> Software Engineering student focused on building intelligent, production-ready systems.
+
+- **Education** — 5th year Software Engineering student at **UMBB**
+- **Focus** — Artificial Intelligence, Machine Learning & Deep Learning
+- **Learning** — LLMs, RAG & AI-powered applications
+- **Experience** — Web and AI Development, APIs, Microservices & Docker
+- **Mindset** — Always learning and building new projects
 
 ---
 
