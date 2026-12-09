@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E3A8A&height=200&section=header&text=Kenza%20Atmani&fontSize=64&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,100:7C3AED&height=200&section=header&text=Kenza%20Atmani&fontSize=64&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=680&lines=Software+Engineering+Student+at+UMBB;Backend+and+Applied+AI+Engineer;Building+AI-powered+microservices;Exploring+LLMs%2C+RAG+and+Deep+Learning" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=680&lines=Software+Engineering+Student+at+UMBB;Backend+and+Applied+AI+Engineer;Building+AI-powered+microservices;Exploring+LLMs%2C+RAG+and+Deep+Learning" alt="Typing SVG" />
 
 <a href="https://www.linkedin.com/in/kenza-atmani/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -18,35 +18,42 @@
 
 ---
 
-## About Me
+## Study & Background
 
-> Software Engineering student focused on building intelligent, production-ready systems.
+- 5th year Software Engineering student at the **University of Boumerdes (UMBB)**
+- IT member at **Micro Club USTHB**
+- Focused on **Artificial Intelligence, Machine Learning & Deep Learning**
+- Experienced in **Web and AI Development, APIs, Microservices & Docker**
 
-- **Education** — 5th year Software Engineering student at **UMBB**
-- **Focus** — Artificial Intelligence, Machine Learning & Deep Learning
-- **Learning** — LLMs, RAG & AI-powered applications
-- **Experience** — Web and AI Development, APIs, Microservices & Docker
-- **Mindset** — Always learning and building new projects
+## Projects
 
----
+- **Sahtek Online** — healthcare microservices platform with AI-assisted scan analysis
+- **inference_service** — FastAPI microservice for brain MRI analysis
+- **DoS-Attack** — CPU-exhaustion security challenge on a Flask login endpoint
+- **Code Evaluation Infrastructure** — open-source collaboration for automated code assessment
 
-## GitHub Activity
+## Stack
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ATMANIkenza&show_icons=true&hide_border=true&theme=tokyonight&count_private=true&include_all_commits=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ATMANIkenza&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,nestjs,express,django" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ATMANIkenza&hide_border=true&theme=tokyonight" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ATMANIkenza&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,rabbitmq" />
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,postman,figma" />
 
 </div>
 
 ---
 
+> Learning, building, and exploring the intersection of software and artificial intelligence.
+
+---
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:0F172A&height=110&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:2E1065&height=110&section=footer" width="100%" />
 
 </div>
