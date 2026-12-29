@@ -71,7 +71,7 @@ I care deeply about how software *looks* and how it *holds up under load*. Yes, 
   <tr>
     <td><b>Backend &amp; APIs</b></td>
     <td>
-      <a href="https://docs.nestjs.com/"><img src="https://img.shields.io/badge/NestJS-4a353b?style=flat-square&logo=nestjs&logoColor=f4d5df" alt="NestJS"/></a>
+      <a href="https://docs.nestjs.com/"><img src="https://img.shields.io/badge/NestJS-b76e79?style=flat-square&logo=nestjs&logoColor=fdf8f5" alt="NestJS"/></a>
       <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-b76e79?style=flat-square&logo=fastapi&logoColor=fdf8f5" alt="FastAPI"/></a>
       <a href="https://nodejs.org/en/docs"><img src="https://img.shields.io/badge/Node.js-b76e79?style=flat-square&logo=nodedotjs&logoColor=fdf8f5" alt="Node.js"/></a>
       <a href="https://expressjs.com/"><img src="https://img.shields.io/badge/Express.js-b76e79?style=flat-square&logo=express&logoColor=fdf8f5" alt="Express.js"/></a>
@@ -82,7 +82,7 @@ I care deeply about how software *looks* and how it *holds up under load*. Yes, 
     <td>
       <a href="https://www.tensorflow.org/"><img src="https://img.shields.io/badge/TensorFlow-4a353b?style=flat-square&logo=tensorflow&logoColor=f4d5df" alt="TensorFlow"/></a>
       <a href="https://pytorch.org/docs/stable/index.html"><img src="https://img.shields.io/badge/PyTorch-4a353b?style=flat-square&logo=pytorch&logoColor=f4d5df" alt="PyTorch"/></a>
-      <a href="https://keras.io/"><img src="https://img.shields.io/badge/Keras-4a353b?style=flat-square&logo=keras&logoColor=f4d5df" alt="Keras"/></a>
+      <a href="https://keras.io/"><img src="https://img.shields.io/badge/Keras-b76e79?style=flat-square&logo=keras&logoColor=fdf8f5" alt="Keras"/></a>
       <a href="https://scikit-learn.org/stable/"><img src="https://img.shields.io/badge/Scikit--Learn-b76e79?style=flat-square&logo=scikitlearn&logoColor=fdf8f5" alt="Scikit-learn"/></a>
       <a href="https://pandas.pydata.org/docs/"><img src="https://img.shields.io/badge/Pandas-b76e79?style=flat-square&logo=pandas&logoColor=fdf8f5" alt="Pandas"/></a>
       <a href="https://numpy.org/doc/"><img src="https://img.shields.io/badge/NumPy-b76e79?style=flat-square&logo=numpy&logoColor=fdf8f5" alt="NumPy"/></a>
