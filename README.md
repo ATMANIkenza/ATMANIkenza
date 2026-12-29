@@ -25,7 +25,7 @@
 <!-- Quick Links -->
 <a href="https://linkedin.com/in/kenza-atmani"><img src="https://img.shields.io/badge/LinkedIn-b76e79?style=flat-square&logo=linkedin&logoColor=fdf8f5" alt="LinkedIn"/></a>
 <a href="https://kaggle.com/atmanikenza"><img src="https://img.shields.io/badge/Kaggle-c98c97?style=flat-square&logo=kaggle&logoColor=fdf8f5" alt="Kaggle"/></a>
-<a href="mailto:katmani788@gmail.com"><img src="https://img.shields.io/badge/Email-4a353b?style=flat-square&logo=gmail&logoColor=fdf8f5" alt="Email"/></a>
+<a href="mailto:kenza_atmani.fs@univ-boumerdes.dz"><img src="https://img.shields.io/badge/Email-4a353b?style=flat-square&logo=gmail&logoColor=fdf8f5" alt="Email"/></a>
 
 </div>
 
@@ -150,7 +150,7 @@ Always open to thoughtful conversations about software architecture, applied AI,
 &nbsp;
 <a href="https://kaggle.com/atmanikenza"><img src="https://img.shields.io/badge/Kaggle-atmanikenza-c98c97?style=flat-square&logo=kaggle&logoColor=fdf8f5" alt="Kaggle"/></a>
 &nbsp;
-<a href="mailto:katmani788@gmail.com"><img src="https://img.shields.io/badge/Email-katmani788%40gmail.com-4a353b?style=flat-square&logo=gmail&logoColor=fdf8f5" alt="Email"/></a>
+<a href="mailto:kenza_atmani.fs@univ-boumerdes.dz"><img src="https://img.shields.io/badge/Email-kenza__atmani.fs%40univ--boumerdes.dz-4a353b?style=flat-square&logo=gmail&logoColor=fdf8f5" alt="Email"/></a>
 
 <br/><br/>
 
