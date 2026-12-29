@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Editorial Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:fdf8f5,50:f4d5df,100:e8c5ce&height=160&text=Kenza%20Atmani&fontColor=4a353b&fontSize=42&fontAlignY=42&desc=Software%20Engineering%20%7C%20Full-Stack%20%26%20AI%20%7C%20Beauty%20%26%20Brains&descColor=7a4b56&descSize=16&descAlignY=66" width="100%" alt="Kenza Atmani Header"/>
+<img src="./header.svg" width="100%" alt="Kenza Atmani Header"/>
 
 <br/>
 
@@ -9,7 +9,6 @@
 <sub>
   <a href="#about"><b>About</b></a> &nbsp;&middot;&nbsp;
   <a href="#stack"><b>Tech Stack</b></a> &nbsp;&middot;&nbsp;
-  <a href="#projects"><b>Selected Work</b></a> &nbsp;&middot;&nbsp;
   <a href="#exploring"><b>Currently Exploring</b></a> &nbsp;&middot;&nbsp;
   <a href="#metrics"><b>Activity</b></a> &nbsp;&middot;&nbsp;
   <a href="#connect"><b>Connect</b></a>
@@ -120,63 +119,6 @@ Organised by how I use them—and honestly labeled, because knowing the differen
 
 <br/>
 
-## <a id="projects"></a>Selected Work
-
-Click any project below to expand architecture notes, contributions, and technical challenges.
-
-<details open>
-  <summary><b>Sahtek Online</b> — Multiplatform Health System &nbsp;<code>2026</code></summary>
-  <br/>
-  A unified web and mobile healthcare platform connecting patients and doctors through a cloud-deployed microservices architecture.
-  <ul>
-    <li><b>My contributions:</b> Designed the microservices architecture (authentication, booking, storage, notifications, AI dispatcher); built the auth service (JWT, Google OAuth2, Redis, MySQL) and booking module supporting in-person visits and Zoom consultations; implemented secure storage for medical records/prescriptions, real-time notifications, and the Kotlin Android app.</li>
-    <li><b>AI integration:</b> Routed requests via an AI dispatcher to specialized PyTorch models for 2D/3D medical scan classification and segmentation, cancer detection, and blood analysis (90–99% accuracy).</li>
-    <li><b>Stack:</b> NestJS, FastAPI, React, Kotlin, PyTorch, Docker, Kubernetes, Redis, MySQL, MongoDB, Render, Railway, Vercel.</li>
-  </ul>
-</details>
-
-<details>
-  <summary><b>Scientific Publications Analysis</b> — Big Data &amp; Graph Pipeline &nbsp;<code>2026</code></summary>
-  <br/>
-  An end-to-end ETL and graph analytics system built to map research connections and recommend scientific literature.
-  <ul>
-    <li><b>My contributions:</b> Engineered the complete ETL pipeline (extraction via arXiv and Semantic Scholar APIs, cleaning, and Neo4j injection), built article recommendation and community detection algorithms, and extended the workflow with real-time streaming.</li>
-    <li><b>Stack:</b> Python, Neo4j, Apache Kafka, Apache Spark, arXiv API, Semantic Scholar API.</li>
-  </ul>
-</details>
-
-<details>
-  <summary><b>MiniShop</b> — Extensible E-Commerce Platform &nbsp;<code>2026</code></summary>
-  <br/>
-  A clean-architecture e-commerce platform for technical products focused on maintainability and strict layer boundaries.
-  <ul>
-    <li><b>My contributions:</b> Built a pluggable payment subsystem using Registry, Strategy, and Facade design patterns so new providers can be added without modifying existing code; enforced architectural dependency rules with automated ArchUnit tests.</li>
-    <li><b>Stack:</b> Jakarta EE 10, EJB 4.0, JPA 3.1, GlassFish 7, MySQL, ArchUnit.</li>
-  </ul>
-</details>
-
-<details>
-  <summary><b>Agile Mini-Project (MMA)</b> — Full SCRUM &amp; CI/CD Cycle &nbsp;<code>2025</code></summary>
-  <br/>
-  A four-sprint engineering simulation emphasizing delivery discipline and automated code quality.
-  <ul>
-    <li><b>My contributions:</b> Managed the Jira backlog and daily ceremonies across four sprints, and configured a CI/CD pipeline with automated testing and SonarQube static analysis.</li>
-    <li><b>Stack:</b> SCRUM, Jira, GitHub Actions, SonarQube.</li>
-  </ul>
-</details>
-
-<details>
-  <summary><b>Patient Management</b> — Full-Stack Web Application &nbsp;<code>2025</code></summary>
-  <br/>
-  A structured patient record application with full REST coverage and dual-side validation.
-  <ul>
-    <li><b>My contributions:</b> Built the Node.js/Express REST API (client- and server-side validation) paired with a Vue.js interface backed by MySQL.</li>
-    <li><b>Stack:</b> Vue.js, Node.js, Express.js, MySQL.</li>
-  </ul>
-</details>
-
-<br/>
-
 ## <a id="exploring"></a>Currently Exploring
 
 * **Deepening:** PyTorch model deployment and real-world AI integration patterns inside distributed systems.
@@ -199,7 +141,7 @@ Click any project below to expand architecture notes, contributions, and technic
 
 <br/><br/>
 
-<!-- Contribution Snake (requires the GitHub Action workflow below) -->
+<!-- Contribution Snake (requires the GitHub Action workflow) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ATMANIkenza/ATMANIkenza/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ATMANIkenza/ATMANIkenza/output/github-contribution-grid-snake.svg">
